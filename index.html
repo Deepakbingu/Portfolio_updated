@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Deepak | Neon Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="background-canvas"></canvas>
+
+<header>
+  <nav class="navbar">
+    <h2 class="logo">DeepakFolio</h2>
+    <div class="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#home" class="nav-link">Home</a></li>
+      <li><a href="#about" class="nav-link">About</a></li>
+      <li><a href="#skills" class="nav-link">Skills</a></li>
+      <li><a href="#education" class="nav-link">Education</a></li>
+      <li><a href="#certificates" class="nav-link">Certificates</a></li>
+      <li><a href="#projects" class="nav-link">Projects</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section id="home" class="section hero reveal">
+  <div class="hero-text">
+    <h1>Hi, I'm <span>Deepak Sudalai</span></h1>
+    <p>Frontend Developer</p>
+    <a href="DeepakSudalai M resume.pdf" class="neon-btn">Download Resume</a>
+    <a href="mailto:deepaksudalai.m@gmail.com" class="neon-btn" title="deepaksudalai.m@gmail.com">Contact Me</a>
+  </div>
+
+  <div class="hero-img">
+    <img src="dp.jpeg">
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section reveal">
+  <div class="about-container">
+    <h2>About Me</h2>
+    <p>
+      I am a dedicated Computer Science Engineering student with a passion for frontend development and UI/UX design. My journey in web development began with mastering the fundamentals of HTML and CSS, and I've since expanded my expertise to include modern JavaScript frameworks like React. I thrive on creating responsive, interactive, and visually stunning websites that provide exceptional user experiences.<br><br>
+      Beyond coding, I'm deeply interested in emerging technologies, design trends, and open-source contributions. I believe in continuous learning and enjoy tackling complex challenges that push the boundaries of what's possible on the web. Whether it's building dynamic user interfaces or optimizing performance, I'm committed to delivering high-quality solutions that make a difference.<br><br>
+      When I'm not immersed in code, you can find me exploring the latest in tech innovations, collaborating on projects, or sharing knowledge with the developer community. Let's connect and build something amazing together!
+    </p>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="section reveal">
+  <h2>Skills</h2>
+  <div class="skills-grid">
+    <div class="skill-card">
+      <img src="icons/html.png">
+      <p>HTML</p>
+      <div class="progress-bar">
+        <div class="progress" style="--progress: 90%;"></div>
+      </div>
+      <p class="percentage">90%</p>
+    </div>
+    <div class="skill-card">
+      <img src="icons/css.png">
+      <p>CSS</p>
+      <div class="progress-bar">
+        <div class="progress" style="--progress: 85%;"></div>
+      </div>
+      <p class="percentage">85%</p>
+    </div>
+    <div class="skill-card">
+      <img src="icons/js.png">
+      <p>JavaScript</p>
+      <div class="progress-bar">
+        <div class="progress" style="--progress: 80%;"></div>
+      </div>
+      <p class="percentage">80%</p>
+    </div>
+    <div class="skill-card">
+      <img src="icons/react.png">
+      <p>React</p>
+      <div class="progress-bar">
+        <div class="progress" style="--progress: 75%;"></div>
+      </div>
+      <p class="percentage">75%</p>
+    </div>
+    <div class="skill-card">
+      <img src="icons/bootstrap.png">
+      <p>Bootstrap</p>
+      <div class="progress-bar">
+        <div class="progress" style="--progress: 70%;"></div>
+      </div>
+      <p class="percentage">70%</p>
+    </div>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education" class="section reveal">
+  <h2>Education</h2>
+  <div class="education-grid">
+    <div class="edu-card">
+      <h3>B.E Computer Science and Engineering</h3>
+      <p>Francis Xavier Engineering College</p>
+      <p>2023 - 2027 | CGPA: 8.00</p>
+    </div>
+    <div class="edu-card">
+      <h3>HSC - Class XII</h3>
+      <p>Rose Mary Matric.Hr.Sec.School</p>
+      <p>2023 | Percentage: 82%</p>
+    </div>
+  </div>
+</section>
+
+<!-- CERTIFICATES -->
+<section id="certificates" class="section reveal">
+  <h2>Certificates</h2>
+  <div class="certificates-grid">
+    <div class="cert-card">
+      <img src="icons/nptel.png" alt="NPTEL">
+      <h3>NPTEL</h3>
+      <p>Cloud Computing, Cyber Security and Privacy</p>
+    </div>
+    <div class="cert-card">
+      <img src="icons/ccna.png" alt="CCNA">
+      <h3>CCNA</h3>
+      <p>Introduction to Networks</p>
+    </div>
+    <div class="cert-card">
+      <img src="icons/hackerrank.png" alt="HackerRank">
+      <h3>Hackerrank</h3>
+      <p>SQL (Basics)</p>
+    </div>
+    <div class="cert-card">
+      <img src="icons/infosys.png" alt="Infosys">
+      <h3>Infosys</h3>
+      <p>Prompt Engineering</p>
+    </div>
+    <div class="cert-card">
+      <img src="icons/google.png" alt="Google">
+      <h3>Google</h3>
+      <p>Intro to Datastudio</p>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="section reveal">
+  <h2>Projects</h2>
+  <div class="projects-grid">
+    <div class="project-card">
+      <h3>CineZone</h3>
+      <ul class="project-details">
+        <li>Built a stylish, responsive movie streaming site with genre filters and hover-based interactions.</li>
+        <li>Integrated search functionality and implemented a clean UI for seamless browsing.</li>
+        <li>Technologies used: HTML, CSS, JavaScript for frontend development and responsive design.</li>
+      </ul>
+      <div class="links">
+        <a href="https://github.com/Deepakbingu/movie-streaming-website">GitHub</a>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <h3>MetroRide</h3>
+      <ul class="project-details">
+        <li>Developed a modern, responsive car rental site with smooth booking workflow and contact form integration.</li>
+        <li>Implemented dynamic user interface and automated email notifications for booking confirmation.</li>
+        <li>Technologies used: HTML, CSS, JavaScript, React, and Bootstrap for responsive and interactive UI.</li>
+      </ul>
+      <div class="links">
+        <a href="https://github.com/Deepakbingu/car-rental-website">GitHub</a>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <h3> STUFF EXIM Project(Freelance)</h3>
+      <ul class="project-details">
+        <li>Designed and developed a professional portfolio website for Stuff Exim Company as a freelance project.</li>
+        <li>Integrated email communication using Web3Forms API for client inquiries and order requests.</li>
+        <li>Focused on brand identity with an elegant layout, smooth navigation, and responsive UI design.</li>
+        <li>Technologies used: HTML, CSS, JavaScript for frontend, and Web3Forms for seamless email functionality.</li>
+      </ul>
+      <div class="links">
+        <a href="https://fourbitinnovations-creator.github.io/Stuff-Exim/">GitHub</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section reveal">
+  <h2>Contact</h2>
+  <form action="https://api.web3forms.com/submit" method="POST">
+    <input type="hidden" name="access_key" value="949590b3-cb50-4d3a-a6bf-49350bce1253">
+    <input type="text" name="name" placeholder="Name" required>
+    <input type="email" name="email" placeholder="Email" required>
+    <textarea name="message" placeholder="Message" required></textarea>
+    <button class="neon-btn">Send</button>
+  </form>
+</section>
+
+<footer>
+  <div class="social-icons">
+    <a href="https://github.com/Deepakbingu"><img src="icons/github.png" alt="GitHub"></a>
+  </div>
+  <p>© 2025 Deepak Sudalai</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
